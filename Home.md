@@ -9,7 +9,7 @@
   * What's New in 1.1
   * What's New in 1.2
   * What's New in 1.3
-2. Getting Started
+[2.  Getting Started](https://github.com/sangttc00522/Kotlin-Docs/wiki/Getting-Started)
   * Basic Syntax
   * Idioms
   * Coding Conventions
