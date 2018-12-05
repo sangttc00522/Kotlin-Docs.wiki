@@ -37,6 +37,23 @@
 * Inline Classes
 * Delegation
 * Delegated Properties
+
 [5. Functions and Lambdas](https://github.com/sangttc00522/Kotlin-Docs/wiki/Functions-and-Lambdas)
+* Functions
+* Lambdas
+* Inline Functions
 
 [6. Other](https://github.com/sangttc00522/Kotlin-Docs/wiki/Other)
+* Destructuring Declarations
+* Collections
+* Ranges
+* Type Checks and Casts
+* This expressions
+* Equality
+* Operator overloading
+* Null Safety
+* Exceptions
+* Annotations
+* Reflection
+* Type-Safe Builders
+* Type Aliases
