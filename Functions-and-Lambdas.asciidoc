@@ -1,0 +1,5 @@
+# Nội dung
+* Functions
+* Lambdas
+* Inline Functions
+
