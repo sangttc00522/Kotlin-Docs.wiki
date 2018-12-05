@@ -1,7 +1,9 @@
-# **Getting Started**
+# Getting Started
 ***
 
-Nội dung 
+# Nội dung 
+***
+
 Basic Syntax
 - Idioms
 - Coding Conventionsnsons
