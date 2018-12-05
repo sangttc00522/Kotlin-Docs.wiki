@@ -9,7 +9,7 @@
   * What's New in 1.1
   * What's New in 1.2
   * What's New in 1.3
-2. Getting Started
+
   * Basic Syntax
   * Idioms
   * Coding Conventions
