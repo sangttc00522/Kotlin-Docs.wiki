@@ -11,9 +11,9 @@
   * What's New in 1.3
 
 [2. Getting Started](https://github.com/sangttc00522/Kotlin-Docs/wiki/Getting-Started)
-  * Basic Syntax
-  * Idioms
-  * Coding Conventions
+* Basic Syntax
+* Idioms
+* Coding Conventions
 3. Basic
   * Basic Types
   * Packages and Imports
