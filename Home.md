@@ -23,5 +23,7 @@
 * Returns and Jumps
 
 [4. Classes and Objects](https://github.com/sangttc00522/Kotlin-Docs/wiki/Classes-and-Objects)
-5. Functions and Lambdas
-6. Other
+
+[5. Functions and Lambdas](https://github.com/sangttc00522/Kotlin-Docs/wiki/Functions-and-Lambdas)
+
+[6. Other](https://github.com/sangttc00522/Kotlin-Docs/wiki/Other)
