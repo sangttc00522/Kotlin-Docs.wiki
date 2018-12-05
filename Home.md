@@ -23,7 +23,20 @@
 * Returns and Jumps
 
 [4. Classes and Objects](https://github.com/sangttc00522/Kotlin-Docs/wiki/Classes-and-Objects)
-
+* Classes and Inheritance
+* Properties and Fields
+* Interfaces
+* Visibility Modifiers
+* Extensions
+* Data Classes
+* Sealed Classes
+* Generics
+* Nested Classes
+* Enum Classes
+* Objects
+* Inline Classes
+* Delegation
+* Delegated Properties
 [5. Functions and Lambdas](https://github.com/sangttc00522/Kotlin-Docs/wiki/Functions-and-Lambdas)
 
 [6. Other](https://github.com/sangttc00522/Kotlin-Docs/wiki/Other)
