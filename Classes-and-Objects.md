@@ -1,5 +1,5 @@
 # Nội dung
-* Classes and Inheritance
+* <a href="#C4">Classes and Inheritance</a>
 * Properties and Fields
 * Interfaces
 * Visibility Modifiers
@@ -13,4 +13,4 @@
 * Inline Classes
 * Delegation
 * Delegated Properties
-
+<h2 id="C4">1. Classes and Inheritance</h2>
