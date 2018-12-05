@@ -1,0 +1,19 @@
+# Nội dung
+* Functions
+* Lambdas
+* Inline Functions
+#+BEGIN_QUOTE
+val a: Int = 1  // immediate assignment
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+val b = 2   // `Int` type is inferred
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+val c: Int  // Type required when no initializer is provided
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+c = 3       // deferred assignment
+#+END_QUOTE
