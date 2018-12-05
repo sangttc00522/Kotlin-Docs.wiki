@@ -1,24 +1,25 @@
 # Nội dung
 1. Overview
-  * Kotlin for Server Side
-  * Kotlin for Android
-  * Kotlin for JavaScript
-  * Kotlin for Native
-  * Coroutines
-  * Multiplatform
-  * What's New in 1.1
-  * What's New in 1.2
-  * What's New in 1.3
+* Kotlin for Server Side
+* Kotlin for Android
+* Kotlin for JavaScript
+* Kotlin for Native
+* Coroutines
+* Multiplatform
+* What's New in 1.1
+* What's New in 1.2
+* What's New in 1.3
 
 [2. Getting Started](https://github.com/sangttc00522/Kotlin-Docs/wiki/Getting-Started)
 * Basic Syntax
 * Idioms
 * Coding Conventions
-3. Basic
-  * Basic Types
-  * Packages and Imports
-  * Control Flow
-  * Returns and Jumps
+
+[3. Basic](https://github.com/sangttc00522/Kotlin-Docs/wiki/Basics)
+* Basic Types
+* Packages and Imports
+* Control Flow
+* Returns and Jumps
 4. Classes and Objects
 5. Functions and Lambdas
 6. Other
