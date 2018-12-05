@@ -1,4 +1,4 @@
-Nội dung# 
+# Nội dung
 * Basic Types
 * Packages and Imports
 * Control Flow
