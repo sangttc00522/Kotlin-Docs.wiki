@@ -21,6 +21,7 @@
 * Packages and Imports
 * Control Flow
 * Returns and Jumps
-4. Classes and Objects
+
+[4. Classes and Objects](https://github.com/sangttc00522/Kotlin-Docs/wiki/Classes-and-Objects)
 5. Functions and Lambdas
 6. Other
