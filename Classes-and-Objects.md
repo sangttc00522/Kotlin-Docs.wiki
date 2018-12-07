@@ -13,7 +13,7 @@
 * Inline Classes
 * Delegation
 * Delegated Properties
-<h2 id="C4">1. Classes and Inheritance</h2>
+
 <h3>Classes</h3>
 Khởi tạo class trong kotlin sử dụng từ khóa class:
 ----
